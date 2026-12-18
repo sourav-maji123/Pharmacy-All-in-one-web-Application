@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+/* =========================
+   Global Reset
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Root
+========================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+/* =========================
+   Body
+========================= */
+
+body {
+  font-family: Inter, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* =========================
+   Dark Mode
+========================= */
+
+html.dark body {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+/* =========================
+   Selection
+========================= */
+
+::selection {
+  background: #2563eb;
+  color: white;
+}
+
+/* =========================
+   Scrollbar
+========================= */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1d4ed8;
+}
+
+/* Dark Scrollbar */
+
+html.dark ::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #60a5fa;
+}
+
+/* =========================
+   Inputs
+========================= */
+
+input,
+select,
+textarea {
+  transition: all 0.25s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+button {
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* =========================
+   Tables
+========================= */
+
+table {
+  border-collapse: collapse;
+}
+
+th {
+  font-weight: 600;
+}
+
+/* =========================
+   Images
+========================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================
+   Cards Animation
+========================= */
+
+.card-hover {
+  transition: all .25s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+/* =========================
+   Fade Animation
+========================= */
+
+.fade {
+  animation: fade .4s ease;
+}
+
+@keyframes fade {
+
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width:768px){
+
+  body{
+    font-size:15px;
+  }
+
+}

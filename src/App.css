@@ -1,0 +1,16 @@
+.app{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+}
+
+.main-container{
+display:flex;
+flex:1;
+}
+
+.content{
+flex:1;
+padding:20px;
+background:#f5f7fb;
+}

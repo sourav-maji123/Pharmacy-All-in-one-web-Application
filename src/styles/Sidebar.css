@@ -1,0 +1,25 @@
+.sidebar{
+    width:240px;
+    min-height:calc(100vh - 70px);
+    background:#1e293b;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.sidebar a{
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:#334155;
+}
+
+.sidebar a.active{
+    background:#2563eb;
+}
