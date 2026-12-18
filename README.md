@@ -10,6 +10,7 @@ Currently, two official plugins are available:
 ## React Compiler
 
 The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Project link:https://sparkling-donut-5d1d0c.netlify.app/login
 
 ## Expanding the Oxlint configuration
 
